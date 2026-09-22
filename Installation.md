@@ -39,13 +39,13 @@ The demo is a separate private app in `demo/`. It imports public package entry p
 
 | Import | Use |
 | --- | --- |
-| `@webnim-math/engine/document` | Scene types, compiler, evaluator, schema and capability lists |
-| `@webnim-math/engine/browser` | Browser player and player types |
-| `@webnim-math/engine/browser/style.css` | Math label styles and packaged font references |
-| `@webnim-math/engine/scene-v1.schema.json` | Structural JSON schema |
-| `@webnim-math/engine` | Older `Engine`, `SceneBuilder`, factories and helpers |
-| `@webnim-math/engine/react` | Optional `Stage` adapter for the older scene/frame API |
-| `@webnim-math/engine/react/style.css` | Styles for that React adapter |
+| `webnim/document` | Scene types, compiler, evaluator, schema and capability lists |
+| `webnim/browser` | Browser player and player types |
+| `webnim/browser/style.css` | Math label styles and packaged font references |
+| `webnim/scene-v1.schema.json` | Structural JSON schema |
+| `webnim` | Older `Engine`, `SceneBuilder`, factories and helpers |
+| `webnim/react` | Optional `Stage` adapter for the older scene/frame API |
+| `webnim/react/style.css` | Styles for that React adapter |
 
 React is an optional peer dependency. KaTeX, Three.js, AJV and polygon-clipping are package dependencies. A React application can also mount the document player directly in a DOM container.
 

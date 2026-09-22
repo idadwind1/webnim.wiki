@@ -1180,6 +1180,8 @@ Example space: `plane2d`.
 
 ## ArrowVectorField
 
+Sampling uses Cartesian coordinates, including in polar spaces. Defaults: spacing 1, lengthScale 0.6, maxLength 0.8 × spacing. Without zRange, 3D sampling lies on z=0. At most 4096 arrows are generated; zero/non-finite vectors are skipped.
+
 Sample a Cartesian vector field on a bounded grid. In space3d use three expressions and zRange for a volume; lengthScale and maxLength control arrows.
 
 Example space: `plane2d`.
@@ -1215,6 +1217,8 @@ Example space: `plane2d`.
 
 ## StreamLines
 
+The field is frozen at the current scene time and integrated with fourth-order Runge–Kutta. Defaults are step 0.04 and 256 steps, with at most 100000 total integration steps. Integration stops at stationary or non-finite results.
+
 Integrate a Cartesian vector field from each seed using bounded numerical steps. Separate streams remain separate strokes.
 
 Example space: `plane2d`.
@@ -1244,6 +1248,8 @@ Example space: `plane2d`.
 ```
 
 ## TracedPath
+
+Current parameter overrides apply to every historical sample; this does not record mouse-gesture history. Destination object/group/space transforms apply after trace generation.
 
 Sample a referenced point’s historical positions deterministically. start establishes its initial time; duration optionally limits the trailing history window.
 

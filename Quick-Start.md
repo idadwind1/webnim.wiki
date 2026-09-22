@@ -3,9 +3,9 @@
 The following TypeScript example assumes a bundler that supports CSS imports and an HTML element `<div id="scene"></div>`.
 
 ```ts
-import { createPlayer } from '@webnim-math/engine/browser';
-import '@webnim-math/engine/browser/style.css';
-import type { SceneDocument } from '@webnim-math/engine/document';
+import { createPlayer } from 'webnim/browser';
+import 'webnim/browser/style.css';
+import type { SceneDocument } from 'webnim/document';
 
 const scene: SceneDocument = {
   version: 1,

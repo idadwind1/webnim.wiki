@@ -15,11 +15,6 @@
 - [Headless evaluation and validation](Headless-Evaluation)
 - [Integration and lifecycle](App-Integration)
 - [Features and limitations](Features-and-Limitations)
+- [Publishing Webnim](PUBLISHING)
 - [Troubleshooting](Troubleshooting)
 - [Reference files](Source-References)
-
-## Repository guides
-
-- [Declarative scenes](DECLARATIVE-SCENES)
-- [Manim reference coverage](MANIM-COVERAGE)
-- [Publishing Webnim](PUBLISHING)

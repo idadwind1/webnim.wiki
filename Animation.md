@@ -28,6 +28,10 @@ A composition's explicit duration rescales its nested timing. Conflicting simult
 
 Available easing names: `linear`, `smooth`, `ease-in`, `ease-out`, `smoother`, `sine-in`, `sine-out`, `sine-in-out`, `cubic-in`, `cubic-out`, `cubic-in-out`, `quart-in`, `quart-out`, `quart-in-out`, `quint-in`, `quint-out`, `quint-in-out`, `expo-in`, `expo-out`, `expo-in-out`, `circ-in`, `circ-out`, `circ-in-out`.
 
+## Legacy documents
+
+Use `events`, `EventGroup`, `SceneEvent` and `supportedEvents` in new documents. The compiler normalizes legacy `animations` and `AnimationGroup` JSON, but rejects both timeline keys in the same scope. The published schema describes canonical documents.
+
 ---
 
 [Wiki home](Home) · [Quick start](Quick-Start)
