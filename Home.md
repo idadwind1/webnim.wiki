@@ -30,3 +30,9 @@ From the repository root, run `npm install` followed by `npm run demo` to open t
 - [Source references](Source-References)
 
 Use the document API for new integrations. The root package also exports an older builder API with different scene and frame types. These pages document Webnim's supported behavior, not Python Manim compatibility.
+
+## Repository guides
+
+- [Declarative scenes](DECLARATIVE-SCENES)
+- [Manim reference coverage](MANIM-COVERAGE)
+- [Publishing Webnim](PUBLISHING)

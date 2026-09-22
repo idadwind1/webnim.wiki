@@ -1,7 +1,8 @@
 # Reference files
 
-- [Detailed scene authoring guide](https://github.com/idadwind1/webnim/blob/main/docs/DECLARATIVE-SCENES.md)
-- [Feature coverage and limitations](https://github.com/idadwind1/webnim/blob/main/docs/MANIM-COVERAGE.md)
+- [Detailed scene authoring guide](DECLARATIVE-SCENES)
+- [Feature coverage and limitations](MANIM-COVERAGE)
+- [Publishing Webnim](PUBLISHING)
 - [Scene and frame types](https://github.com/idadwind1/webnim/blob/main/src/document/types.ts)
 - [Browser player implementation and interfaces](https://github.com/idadwind1/webnim/blob/main/src/player/index.ts)
 - [JSON schema](https://github.com/idadwind1/webnim/blob/main/src/document/scene-v1.schema.json)
